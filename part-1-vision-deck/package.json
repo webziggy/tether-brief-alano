@@ -1,0 +1,18 @@
+{
+  "name": "keet-board-vision-deck",
+  "private": true,
+  "scripts": {
+    "dev": "slidev slides.md --open",
+    "dev:presenter": "slidev presenter.md --open",
+    "build": "slidev build slides.md --out dist",
+    "export": "slidev export slides.md --output keet-board-vision-deck.pdf",
+    "export:presenter": "slidev export presenter.md --output keet-board-vision-presenter.pdf"
+  },
+  "dependencies": {
+    "@slidev/cli": "^51.6.0",
+    "@slidev/theme-default": "^0.25.0"
+  },
+  "devDependencies": {
+    "playwright-chromium": "^1.50.0"
+  }
+}

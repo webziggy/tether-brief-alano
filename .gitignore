@@ -1,0 +1,15 @@
+# Local private brief & candidate docs
+local-docs/
+AGENTS.md
+
+# OS & editor junk
+.DS_Store
+.vscode/
+.idea/
+
+# Build & dependencies
+node_modules/
+dist/
+build/
+.env
+.env.*
