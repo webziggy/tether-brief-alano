@@ -75,24 +75,24 @@ Speaker Notes (Appendix B):
 
 <div class="eyebrow">Appendix C · Binary Diet & Week-1 Discovery (Q&A Reserve)</div>
 
-## Cutting the 256.7 MB APK & Week-1 Internal Discovery Agenda
+## Slimming ~239 MB iOS / ~256 MB Sideloads & Week-1 Discovery
 
 <div class="subtitle">Closing the emerging-market conversion gap while validating assumptions directly with Keet teams.</div>
 
 <div class="grid grid-cols-2 gap-4 mt-4">
   <div class="card py-4 px-5">
-    <h3>Path Toward &lt;80 MB Mobile Binary</h3>
+    <h3>Binary Diet & Older-Android Reach</h3>
     <ul class="text-[13px] leading-relaxed mt-3 space-y-2.5">
-      <li><strong>Baseline Handicap:</strong> Keet Android v4.27.1 (~256.7 MB, Android 10+) vs. Telegram (53.7 MB), Signal (54.6 MB), SimpleX (89.0 MB).</li>
-      <li><strong>Modular Split Strategy:</strong> Move QVAC model weights, language packs, sticker bundles, and optional media codecs out of base install into on-demand Play Asset Delivery / <code>Hyperdrive</code> lazy-loading.</li>
-      <li><strong>ABI & Compatibility Audit:</strong> Strip unused native <code>.so</code> slices across RN + <code>bare-kit</code> and evaluate Android 8/9 support to unlock metered emerging-market handsets & fast BLE APK sharing.</li>
+      <li><strong>Play Split vs. Full Packages:</strong> Google Play already delivers a ~71 MB compressed device split (4.1★), whereas iOS (~238.6 MB) and standalone/sideloaded APK/XAPK bundles (~256.7 MB for blocked corridors &amp; BLE APK shares) remain heavy alongside an Android 10+ floor.</li>
+      <li><strong>Modular Split Strategy:</strong> Move QVAC model weights, language packs, sticker bundles, and optional media codecs out of base installs into on-demand Asset Delivery / <code>Hyperdrive</code> lazy-loading.</li>
+      <li><strong>ABI &amp; OS Floor Audit:</strong> Strip unused native <code>.so</code> slices across RN + <code>bare-kit</code> and evaluate Android 8/9 support to unlock metered emerging-market handsets & fast BLE APK sharing.</li>
     </ul>
   </div>
   <div class="card-amber py-4 px-5">
     <h3>First-Week Questions for Engineering & Business</h3>
     <ol class="text-[13px] leading-relaxed mt-3 space-y-2.5">
       <li>What are true D1/D7/D30 retention & push-to-hydrate failure rates behind the ~600K/30d install surge?</li>
-      <li>What is the exact byte breakdown of the 256.7 MB APK and 238.6 MB IPA?</li>
+      <li>What is the exact byte breakdown across the ~71 MB Play split, ~256.7 MB universal APK, and 238.6 MB IPA?</li>
       <li>What are current blind-peer / blind-push capacity limits, unit costs, and top <code>Autobase</code> crash signatures?</li>
       <li>How does leadership want Keet handles and <code>@tether.me</code> / Tether Wallet identities to converge?</li>
     </ol>

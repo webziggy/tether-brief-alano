@@ -35,7 +35,7 @@ css: unocss
 </div>
 
 <div v-click="4" class="card-amber mt-5 py-3 px-4 text-xs leading-relaxed">
-  <strong class="text-amber-300">Explicit Assumptions:</strong> Internal Keet active-user counts, retention, and helper-server costs are not public. Figures here use public app-store trackers (~2.5M Android installs, <code>1M+</code> Play bracket), Keet v4.27.1 release notes, <code>docs.pears.com</code>, and public Signal/Tether figures — to validate with Keet teams in Week 1.
+  <strong class="text-amber-300">Explicit Assumptions:</strong> Internal Keet active-user counts, retention, and helper-server costs are not public. Figures here use public app-store trackers (~2.5M Android installs, <code>1M+</code> Play bracket), Keet v4.27.2 live testing &amp; release notes, <code>docs.pears.com</code>, and public Signal/Tether figures — to validate with Keet teams in Week 1.
 </div>
 
 <div class="footer-note">
@@ -123,27 +123,27 @@ PRESENTER NOTES (Slide 2 · ~90s):
 
 <div class="subtitle">Keet ships fast and handles massive rooms — yet everyday phone reliability still breaks user trust.</div>
 
-<div class="grid grid-cols-2 gap-4 mt-4">
-  <div v-click="1" class="card-sky py-4 px-5">
+<div class="grid grid-cols-2 gap-4 mt-3">
+  <div v-click="1" class="card-sky py-3 px-4">
     <h3>What Is Already Working</h3>
-    <ul class="text-[13px] leading-relaxed mt-3 space-y-2.5">
-      <li><strong>Real pull:</strong> ~2.5M Android installs (~600K in the last 30 days; 4.5★ App Store) — growing in Russia, Turkey, Mexico, and the UK.</li>
+    <ul class="text-[12.5px] leading-snug mt-2 space-y-2">
+      <li><strong>Real pull:</strong> ~2.5M Android installs (~600K in the last 30 days; 4.1★ Play Store / 4.5★ App Store) — growing in Russia, Turkey, Mexico, and the UK.</li>
       <li><strong>Proven scale:</strong> Public rooms already handle thousands of concurrent users without central media servers.</li>
-      <li><strong>Strong pace:</strong> Weekly releases adding polls, light mode, offline Bluetooth chat, and local translation.</li>
+      <li><strong>Strong pace:</strong> Weekly releases adding seedless signup, Bluetooth chat, light mode, and local translation.</li>
     </ul>
   </div>
-  <div v-click="2" class="card py-4 px-5">
+  <div v-click="2" class="card py-3 px-4">
     <h3 class="text-rose-400">What Loses Mainstream Users</h3>
-    <ul class="text-[13px] leading-relaxed mt-3 space-y-2">
-      <li><strong>"Ghost notifications":</strong> Phone buzzes, chat opens empty because the waking phone failed to sync in time (top Play Store complaint).</li>
-      <li><strong>Cold-start drop-off:</strong> Leading with a 24-word recovery phrase and invite codes leaves new users asking, <em>"How do I message you?"</em></li>
-      <li><strong>257 MB download:</strong> Nearly <strong>5× Telegram (54 MB)</strong> — blocks budget phones and mobile data in emerging markets.</li>
-      <li><strong>Trust &amp; visibility gaps:</strong> Closed-source app deters privacy advocates; error reporting forms were removed in v4.24.</li>
+    <ul class="text-[12.5px] leading-snug mt-2 space-y-1.5">
+      <li><strong>"Ghost notifications":</strong> Phone buzzes, chat opens empty because the waking phone failed to sync (top Play Store complaint).</li>
+      <li><strong>Cold-start friction:</strong> Mandatory-digit <code>@handles</code> stall signup; first rooms hang on <em>"Loading..."</em> instead of effortless invites.</li>
+      <li><strong>Heavy iOS &amp; sideload size:</strong> ~239 MB iOS &amp; ~256 MB full APK (vs. ~71 MB Play split), plus an Android 10+ floor.</li>
+      <li><strong>Hidden safety &amp; trust gaps:</strong> Closed-source client deters advocates; key backups &amp; background sync sit buried in Settings.</li>
     </ul>
   </div>
 </div>
 
-<div v-click="3" class="card-amber mt-4 py-3 px-4 text-[13px] leading-relaxed">
+<div v-click="3" class="card-amber mt-3 py-2.5 px-4 text-[12.5px] leading-snug">
   <strong class="text-amber-300">Rule #1:</strong> Fix mobile alerts, 60-second setup, and app size <em>before</em> spending effort driving mass-market downloads.
 </div>
 
@@ -154,10 +154,10 @@ PRESENTER NOTES (Slide 2 · ~90s):
 
 <!--
 PRESENTER NOTES (Slide 3 · ~90s):
-- Praise the team first: weekly shipments, Autobee upgrade (v4.22), bare-kit isolation, Pear v3 pear-runtime OTA, BLE offline chat.
-- Explain the top Google Play complaint (Nov 21, 2026; 219 helpful votes): 4 days of ghost notifications and broken group sync.
-- Technical receipts if Head of Platform probes: blind-push strips inline payloads above ~4 KB, forcing a wake-to-replicate handshake over CGNAT; combined with open holepunchto/autobase liveness bugs (#374, #380, #381, #386) and missing error-reporting telemetry since v4.24, users hit empty chats.
-- Also note APK bloat: 256.7 MB Android (Android 10+ only) / 238.6 MB iOS vs. Telegram 53.7 MB and Signal 54.6 MB.
+- Praise the team first: weekly shipments, v4.27.2 already removed the upfront 24-word wall (keys generate silently on-device), added `Error Log` on Profile, Autobee upgrade (v4.22), bare-kit isolation, Pear v3 pear-runtime OTA, BLE offline chat.
+- Explain what *still* breaks mainstream onboarding from live v4.27.2 testing: `@handle` requires a digit (spinning on "Reserving username..."), joining `Keet News` sat at `0 member · Loading messages...` -> `Taking longer than expected` (~12s), `Running in background` defaults OFF in Settings, and encrypted recovery backup nudges sit buried in Privacy & Security instead of firing after first chat.
+- Top Play Store complaint (Nov 21, 2026; 219 helpful votes): 4 days of ghost notifications and broken group sync. Technical receipts: `blind-push` strips inline payloads above ~4 KB, forcing wake-to-replicate over CGNAT, while automated runtime health telemetry is still missing beyond manual Error Log.
+- Also note binary footprint accurately: Google Play already delivers a ~71 MB compressed device split (4.1★ across ~9K reviews), whereas iOS (~238.6 MB) and standalone/sideloaded `.xapk`/APK packages (~256.7 MB — used in blocked countries and offline BLE APK sharing) remain heavy, alongside an Android 10+ OS minimum.
 -->
 
 ---
@@ -203,7 +203,7 @@ PRESENTER NOTES (Slide 3 · ~90s):
 <!--
 PRESENTER NOTES (Slide 4 · ~90s):
 - Avoid pitching "everyone everywhere on Day 1." Pick a sharp beachhead where Keet's P2P strengths are an immediate practical win.
-- Emphasise the desktop+mobile pairing bonus: cross-border builders and creators leave laptops open on Wi-Fi, acting as always-on seeders for their phones and friends' rooms (directly bridging Problem 1 and Problem 3).
+- Emphasise the desktop+mobile pairing bonus (tested live on Android + Mac in v4.27.2 — QR linking works, though linked devices currently show raw hashes like `4w95q84m...` instead of friendly names like `MacBook Pro`): laptops sit open on Wi-Fi acting as always-on seeders.
 - Reiterate the collaborative Week-1 commitment from the cover letter: investigate directly with engineering, design, marketing, and business first.
 -->
 
@@ -224,8 +224,8 @@ PRESENTER NOTES (Slide 4 · ~90s):
     <ul class="text-[12.5px] leading-relaxed space-y-2">
       <li><strong>Alerts that show the message:</strong> Deliver short texts inside the wakeup alert itself and auto-heal stalled group sync.</li>
       <li><strong>Works on strict Wi-Fi &amp; mobile data:</strong> Automatic encrypted relay fallback when firewalls block direct connections.</li>
-      <li><strong>Join in under 60 seconds:</strong> Start chatting with Face ID / passkey first; save the 24-word backup for later.</li>
-      <li><strong>Lighter app (&lt;80 MB) &amp; health checks:</strong> Move heavy optional packs out of the base download; restore privacy-safe crash/sync metrics.</li>
+      <li><strong>Fast first join &amp; prompted backup:</strong> Drop digit rules on <code>@handles</code>, cut room-load stalls, and prompt 1-tap backup after first chat.</li>
+      <li><strong>Slim iOS/sideload &amp; health checks:</strong> Trim ~239–256 MB iOS/offline packs via on-demand loading, support older Androids, and add privacy-safe health metrics.</li>
     </ul>
   </div>
   <div v-click="2" class="card-amber py-4 px-5 flex flex-col justify-between">
@@ -254,7 +254,7 @@ PRESENTER NOTES (Slide 4 · ~90s):
 <!--
 PRESENTER NOTES (Slide 5 · ~90s):
 - Plain-English translation of our P0/P1 priorities and Stable vs. Experimental commitment.
-- Technical receipts if asked: Core Stable covers Autobase freeze fixes, inline <4 KB decryption inside iOS Notification Service Extension / Android FCM handlers, automatic TCP/443 blind-relay failover, stripped opt-in telemetry (NAT type, punch rate, wake latency), progressive passkeys, and Android App Bundle diet (<80 MB target).
+- Technical receipts if asked: Core Stable covers multi-writer sync freeze fixes, inline <4 KB decryption inside iOS Notification Service Extension / Android FCM handlers, automatic TCP/443 blind-relay failover, smart adaptive background mode (rather than hiding `Running in background` OFF in Settings), stripped opt-in runtime telemetry beyond manual `Error Log`, `@handle`/cold-join polish, modular on-demand packs to slim iOS (~239 MB) and standalone APK (~256 MB) builds beyond the ~71 MB Play split, and Android 8/9 support.
 - Note how splitting work across Mobile (RN/Expo + bare-kit), Desktop (pear-runtime), and P2P Core aligns cleanly with Tether's actual org chart.
 -->
 
@@ -272,7 +272,7 @@ PRESENTER NOTES (Slide 5 · ~90s):
       <div class="text-xs font-bold text-sky-300">STAGE 1</div>
       <div class="text-sm font-extrabold text-white mt-0.5">Reliable Wedge</div>
       <div class="text-xs text-emerald-300 font-semibold mt-0.5">~2.5M → 20M MAU</div>
-      <p class="text-[11.5px] leading-relaxed text-slate-300 mt-2.5">Fix mobile alerts, &lt;80 MB app, 60s invite, laptop pairing.</p>
+      <p class="text-[11.5px] leading-relaxed text-slate-300 mt-2.5">Fix mobile alerts, 60s invite, slim iOS/sideload, laptop pairing.</p>
     </div>
     <div class="mt-3 pt-2.5 border-t border-slate-700/60 text-[10.5px] leading-snug text-slate-300">
       <strong>Track:</strong> &lt;60s join %, &lt;5s alert delivery %, D7/D30 retention
@@ -451,5 +451,5 @@ PRESENTER NOTES (Slide 8 · ~90s):
 - Note Risk 2 ties directly to business continuity: Keet separates data custody (always on user devices) from replaceable availability helpers — unlike WhatsApp/Slack where a server outage kills access to everything.
 - IP-hiding relay toggle (Risk 3): Direct `Hyperswarm` connections normally expose peer IPs. Opt-in toggle (especially in large public/untrusted rooms) forces traffic through encrypted `blind-relay` (`relayThrough`) hops so strangers only see the relay's IP, while keeping fast zero-relay direct P2P as default for trusted contacts.
 - Q&A note on enterprise/sovereign helpers & compliance: Even if an enterprise or government runs its own blind peers, the node stays mathematically blind (zero decryption keys; never add dual-key node inspection, which turns blind caches into honeypots). Regulated compliance/FOIA archiving belongs explicitly at the room edge (a visibly badged Records/Archive peer or MDM on issued devices), reinforcing why staged open-sourcing of the client matters so users know no hidden escrow exists.
-- Invite Q&A and keep Appendix A–C ready in presenter mode if probed on two-tier TTL mechanics, poor-network calling/QUIC lessons, or shrinking the 257 MB mobile download.
+- Invite Q&A and keep Appendix A–C ready in presenter mode if probed on two-tier TTL mechanics, poor-network calling/QUIC lessons, or slimming iOS/sideload packages and expanding older-Android reach.
 -->
