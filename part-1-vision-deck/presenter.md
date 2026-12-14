@@ -5,7 +5,7 @@ colorSchema: dark
 highlighter: shiki
 drawings:
   persist: false
-transition: slide-left
+transition: fade-out
 mdc: true
 css: unocss
 src: ./slides.md
