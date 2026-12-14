@@ -188,7 +188,7 @@ PRESENTER NOTES (Slide 3 · ~90s):
       <p class="text-[13px] leading-relaxed mt-2.5 text-slate-200">Unlike casual users with one budget phone, this group naturally uses <strong>a laptop alongside their phone</strong>.</p>
       <div v-click="3" class="card-sky mt-4 py-3 px-4 text-[13px] leading-relaxed">
         <strong class="text-sky-300">Linked Laptop = Free Personal Backup</strong><br/>
-        Pairing a laptop by QR gives their phone an always-on private mirror — fixing offline media sync with zero server cost.
+        Pairing a laptop by QR gives their phone a longer-online (not 24/7) private mirror — catching most offline media sync with zero server cost.
       </div>
     </div>
     <p class="text-xs leading-relaxed mt-4 mb-0 text-slate-400"><strong>Week-1 Discovery:</strong> Verify real retention, crash patterns, and helper load with Keet engineers and business leads before locking multi-quarter bets.</p>
@@ -203,7 +203,7 @@ PRESENTER NOTES (Slide 3 · ~90s):
 <!--
 PRESENTER NOTES (Slide 4 · ~90s):
 - Avoid pitching "everyone everywhere on Day 1." Pick a sharp beachhead where Keet's P2P strengths are an immediate practical win.
-- Emphasise the desktop+mobile pairing bonus (tested live on Android + Mac in v4.27.2 — QR linking works, though linked devices currently show raw hashes like `4w95q84m...` instead of friendly names like `MacBook Pro`): laptops sit open on Wi-Fi acting as always-on seeders.
+- Emphasise the desktop+mobile pairing bonus (tested live on Android + Mac in v4.27.2 — QR linking works, though linked devices currently show raw hashes like `4w95q84m...` instead of friendly names like `MacBook Pro`): laptops sit open on Wi-Fi for hours acting as longer-online (not 24/7) high-storage seeders — while multi-day helper TTLs and group peer overlap cover closed-lid downtime.
 - Reiterate the collaborative Week-1 commitment from the cover letter: investigate directly with engineering, design, marketing, and business first.
 -->
 
