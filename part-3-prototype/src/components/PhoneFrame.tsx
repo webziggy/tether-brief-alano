@@ -341,7 +341,7 @@ export const PhoneFrame: React.FC<PhoneFrameProps> = ({
                       onClick={onSwitchToProposed}
                       className="mt-4 px-3.5 py-2 rounded-xl bg-[#29c5e6] text-[#071019] text-xs font-bold hover:brightness-110 cursor-pointer"
                     >
-                      Apply Proposed Fix →
+                      See Proposed Fix (Scene 2) →
                     </button>
                   )}
                 </div>

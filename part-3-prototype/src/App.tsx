@@ -426,32 +426,7 @@ export function App() {
   };
 
   const handleSwitchToProposed = () => {
-    setMode('proposed');
-    setGhostLoadingStage('idle');
-    setActiveScene(2);
-    setNotification({
-      id: `n-fixed-${Date.now()}`,
-      title: 'Maya Chen · Rough Cut Review',
-      subtitle: 'Decrypted on device (184 B / 4,096 B cap)',
-      body: 'Sent the colour grade — can you check 01:14 before 4pm?',
-      isGenericPlaceholder: false,
-      bytes: 184,
-      decryptedLocally: true,
-      arrivalSeconds: 0.4,
-      arrivedAtLabel: 'now',
-    });
-    setMessages([
-      ...INITIAL_MESSAGES,
-      {
-        id: 'm-fixed',
-        sender: 'maya',
-        senderName: 'Maya Chen',
-        timestamp: '19:42',
-        text: 'Sent the colour grade — can you check 01:14 before 4pm?',
-        bytes: 184,
-        delivery: 'delivered-direct',
-      },
-    ]);
+    handleSelectScene(2);
   };
 
   const traceData = useMemo((): {
