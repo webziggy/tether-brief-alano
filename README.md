@@ -12,7 +12,7 @@ Everything across Parts 1–4 is structured around a single thread: **fixing mob
 | :--- | :--- | :--- | :--- |
 | **Part 1** | **Board Vision Deck** *(max 8 slides)* | [keet-board-vision-deck.pdf](part-1-vision-deck/keet-board-vision-deck.pdf) · [slides.md](part-1-vision-deck/slides.md) · [Presenter Deck (11 slides)](part-1-vision-deck/keet-board-vision-presenter.pdf) · [Board ↔ Tech Glossary](part-1-vision-deck/board-tech-glossary.md) | Complete |
 | **Part 2** | **Technical Deep Dive** *(max 2 pages · Offline Delivery & Alerts)* | [keet-technical-deep-dive.pdf](part-2-technical-deep-dive/keet-technical-deep-dive.pdf) · [keet-technical-deep-dive.md](part-2-technical-deep-dive/keet-technical-deep-dive.md) | Complete |
-| **Part 3** | **AI-Built Clickable Prototype** *(Offline Delivery & Honest Sync)* | [Live App (GitHub Pages)](https://webziggy.github.io/tether-brief-alano/) · [Source](part-3-prototype/) · [Walkthrough Script](part-3-prototype/WALKTHROUGH_SCRIPT.md) | Built & Verified |
+| **Part 3** | **AI-Built Clickable Prototype** *(Offline Delivery & Honest Sync)* | [Live App (GitHub Pages)](https://webziggy.github.io/tether-brief-alano/) · [Walkthrough Video (2m 58s)](part-3-prototype/walkthrough.mp4) · [Source](part-3-prototype/) · [Walkthrough Script](part-3-prototype/WALKTHROUGH_SCRIPT.md) | Complete |
 | **Part 4** | **First Two 2-Week Sprints** | *Pending final prototype video review* | Next |
 
 ---
