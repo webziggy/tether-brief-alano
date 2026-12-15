@@ -3,12 +3,12 @@
 Interactive React prototype bringing **Part 1 Rule #1** and **Part 2 (Offline Delivery & Mobile Alerts)** to life in a UI styled after **Keet v4.27.2** (Android).
 
 - **Live Hosted URL (GitHub Pages):** https://webziggy.github.io/tether-brief-alano/
-- **Video Walkthrough (`2m 58s / <= 3m`):** [walkthrough.mp4](walkthrough.mp4) *(click the preview below)*
+- **Watch Video Walkthrough (`2m 58s / <= 3m`):** https://webziggy.github.io/tether-brief-alano/walkthrough.html *(or [raw MP4](walkthrough.mp4))*
 - **Walkthrough Script:** [WALKTHROUGH_SCRIPT.md](WALKTHROUGH_SCRIPT.md)
 - **AI Tools Used:** Google Antigravity + Gemini (`React 19`, `Vite 6`, `TypeScript`, `Tailwind CSS v4`, `Lucide Icons`)
 - **Approximate Build Time:** ~50 minutes (from PM spec alignment through multi-pass flow & state verification)
 
-[![Keet Offline Delivery & Honest Sync Prototype Preview — click to watch walkthrough video](prototype-preview.jpg)](walkthrough.mp4)
+[![Keet Offline Delivery & Honest Sync Prototype Preview — click to watch walkthrough video](prototype-preview.jpg)](https://webziggy.github.io/tether-brief-alano/walkthrough.html)
 
 ---
 

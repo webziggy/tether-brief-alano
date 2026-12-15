@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { Info, RotateCcw } from 'lucide-react';
+import { Info, PlayCircle, RotateCcw } from 'lucide-react';
 import { PhoneFrame } from './components/PhoneFrame';
 import { ControlDeck } from './components/ControlDeck';
 import { AboutBuildModal } from './components/AboutBuildModal';
@@ -655,6 +655,13 @@ export function App() {
           </div>
 
           <div className="flex items-center gap-2">
+            <a
+              href="./walkthrough.html"
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#151822] hover:bg-[#1b2030] border border-slate-800 hover:border-[#29c5e6]/50 text-xs text-slate-200 cursor-pointer"
+            >
+              <PlayCircle className="w-3.5 h-3.5 text-[#29c5e6]" />
+              <span>Watch Video (2:58)</span>
+            </a>
             <button
               type="button"
               onClick={handleResetDemo}

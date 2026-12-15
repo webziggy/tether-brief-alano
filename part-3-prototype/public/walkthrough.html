@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Keet Prototype Walkthrough Video · Alan Ogilvie</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..800;1,9..40,400..700&family=JetBrains+Mono:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        color-scheme: dark;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+        background: #080a0f;
+        color: #f1f5f9;
+        display: flex;
+        flex-direction: column;
+      }
+      .topbar {
+        border-bottom: 1px solid rgba(30, 41, 59, 0.85);
+        background: rgba(11, 14, 22, 0.92);
+        padding: 12px 24px;
+      }
+      .topbar-inner {
+        max-width: 1080px;
+        margin: 0 auto;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+      .badge {
+        width: 32px;
+        height: 32px;
+        border-radius: 10px;
+        background: linear-gradient(135deg, #29c5e6, #0284c7);
+        color: #06121c;
+        font-weight: 800;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 14px;
+      }
+      h1 {
+        margin: 0;
+        font-size: 16px;
+        font-weight: 700;
+      }
+      .sub {
+        margin: 2px 0 0;
+        font-size: 12px;
+        color: #94a3b8;
+      }
+      .actions {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 8px 14px;
+        border-radius: 10px;
+        font-size: 12.5px;
+        font-weight: 600;
+        text-decoration: none;
+        cursor: pointer;
+        border: 1px solid rgba(51, 65, 85, 0.8);
+        background: #151822;
+        color: #e2e8f0;
+      }
+      .btn:hover {
+        border-color: #29c5e6;
+        color: #ffffff;
+      }
+      .btn-primary {
+        background: #29c5e6;
+        border-color: #29c5e6;
+        color: #071019;
+        font-weight: 700;
+      }
+      .btn-primary:hover {
+        filter: brightness(1.08);
+        color: #071019;
+      }
+      main {
+        flex: 1;
+        max-width: 1080px;
+        width: 100%;
+        margin: 0 auto;
+        padding: 24px;
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+      }
+      .player-card {
+        background: #11141f;
+        border: 1px solid rgba(51, 65, 85, 0.75);
+        border-radius: 18px;
+        padding: 16px;
+        box-shadow: 0 24px 64px rgba(0, 0, 0, 0.6);
+      }
+      video {
+        width: 100%;
+        aspect-ratio: 16 / 10;
+        max-height: 660px;
+        border-radius: 12px;
+        background: #000;
+        display: block;
+      }
+      .chapters {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: 14px;
+        align-items: center;
+      }
+      .chapters-label {
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: #29c5e6;
+        margin-right: 4px;
+      }
+      .chapter-btn {
+        background: #171922;
+        border: 1px solid rgba(51, 65, 85, 0.8);
+        color: #cbd5e1;
+        border-radius: 8px;
+        padding: 6px 10px;
+        font-size: 12px;
+        font-family: inherit;
+        cursor: pointer;
+      }
+      .chapter-btn:hover {
+        border-color: #29c5e6;
+        color: #29c5e6;
+      }
+      .chapter-btn span {
+        font-family: 'JetBrains Mono', monospace;
+        color: #29c5e6;
+        margin-right: 6px;
+        font-size: 11px;
+      }
+      .meta-bar {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 10px;
+        font-size: 12px;
+        color: #94a3b8;
+        padding: 12px 16px;
+        border-radius: 12px;
+        background: #11141f;
+        border: 1px solid rgba(30, 41, 59, 0.85);
+      }
+      .meta-bar strong {
+        color: #f1f5f9;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div class="brand">
+          <div class="badge">K</div>
+          <div>
+            <h1>Keet · Offline Delivery Prototype Walkthrough (2m 58s)</h1>
+            <p class="sub">Part 3 Submission Video · Alan Ogilvie (alan.ogilvie@gmail.com)</p>
+          </div>
+        </div>
+        <div class="actions">
+          <a class="btn" href="./walkthrough.mp4" download>Download MP4 (15 MB)</a>
+          <a class="btn btn-primary" href="./">Open Clickable Prototype →</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <div class="player-card">
+        <video
+          id="walkthrough-video"
+          controls
+          playsinline
+          preload="metadata"
+          poster="./prototype-preview.jpg"
+        >
+          <source src="./walkthrough.mp4" type="video/mp4" />
+          Your browser does not support embedded video playback.
+          <a href="./walkthrough.mp4">Download walkthrough.mp4</a>.
+        </video>
+
+        <div class="chapters" aria-label="Jump to video chapter">
+          <span class="chapters-label">Jump to scene:</span>
+          <button type="button" class="chapter-btn" data-time="0">
+            <span>0:00</span>Intro
+          </button>
+          <button type="button" class="chapter-btn" data-time="15">
+            <span>0:15</span>1. Ghost Bug
+          </button>
+          <button type="button" class="chapter-btn" data-time="40">
+            <span>0:40</span>2. &lt;= 4 KB Lock-Screen Read
+          </button>
+          <button type="button" class="chapter-btn" data-time="70">
+            <span>1:10</span>3. 420 MB Video + Helper TTL
+          </button>
+          <button type="button" class="chapter-btn" data-time="133">
+            <span>2:13</span>4. Offline Reply &amp; Failover
+          </button>
+          <button type="button" class="chapter-btn" data-time="161">
+            <span>2:41</span>Free Sandbox Controls
+          </button>
+        </div>
+      </div>
+
+      <div class="meta-bar">
+        <div>
+          <strong>AI Tools Used:</strong> Google Antigravity + Gemini (React 19, Vite, TypeScript, Tailwind CSS)
+        </div>
+        <div>
+          <strong>Build Time:</strong> ~50 minutes (excluding Premiere recording trim/level)
+        </div>
+      </div>
+    </main>
+
+    <script>
+      const video = document.getElementById('walkthrough-video');
+      document.querySelectorAll('.chapter-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const seconds = Number(btn.getAttribute('data-time') || '0');
+          video.currentTime = seconds;
+          video.play().catch(() => {});
+        });
+      });
+    </script>
+  </body>
+</html>
