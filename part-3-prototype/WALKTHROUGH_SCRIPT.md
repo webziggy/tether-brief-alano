@@ -1,4 +1,4 @@
-# Part 3 Video Walkthrough Script (~2m 15s / Max 3m)
+# Part 3 Video Walkthrough Script (~2m 30s / Max 3m)
 
 **Submission Metadata (Include in Reply Email):**
 - **Live Prototype URL:** https://webziggy.github.io/tether-brief-alano/
@@ -27,10 +27,10 @@
 * **Tap:** Maya's readable notification banner on the lock screen → click **`Next: Scene 3 (420 MB Video & TTL) →`**.
 > *"Now for our proposed fix. Because short texts fit well inside Apple and Google's 4 KB push limit, a locked helper node triggers a tiny encrypted push through the relay — without being able to read a word. My phone decrypts it locally using my device key before the banner even appears, so I read Maya's message straight on the lock screen. When I tap through, Keet switches straight to an encrypted relay and opens the populated chat in under half a second."*
 
-### 1:20–1:55 · Scene 3 — 420 MB Video, Battery Care & Two-Tier Expiry
+### 1:20–2:05 · Scene 3 — 420 MB Video, Battery Care & Two-Tier Expiry
 * **Tap:** the lock-screen banner → *(optional: click **`Fetch video from helper`** to flash the contextual battery prompt, then cancel or continue)* → click **`Jump +8 days`** → click **`Wake Maya Online`** → watch the cyan backfill bar complete → click **`Next: Scene 4 →`**.
-> *"In Scene 3, Maya sends a big 420 MB video alongside text — Keet promises unlimited file sizes, so we need to handle heavy media without paying to archive it forever on servers. Keet pulls the text first so the chat isn't blank, and leaves 'Running in background' off by default to spare battery — only asking permission when you actually request a large file. If we jump 8 days past the helper storage window, the chat text stays safe while the expired video tells you honestly it's waiting for Maya online — plus an optional Personal Helper upgrade. As soon as Maya wakes online, the two devices stream the video directly between themselves, with zero central server cost."*
+> *"In Scene 3, Maya sends a big 420 MB video alongside text. Keet markets unlimited file transfers directly between online devices — yet in practice, shared offline helpers can't cache huge videos forever without building a huge server bill, so the app has to manage that caveat honestly. Keet pulls the text first so the chat isn't blank, and leaves 'Running in background' off by default to spare battery — only asking permission when you actually request a large file. If we jump 8 days past the helper storage window, the chat text stays safe while the expired video tells you honestly it's waiting for Maya online — plus an optional Personal Helper upgrade. As soon as Maya wakes online, the two devices stream the video directly between themselves, with zero central server cost."*
 
-### 1:55–2:20 · Scene 4 — Offline Reply & Mirror Failover
+### 2:05–2:30 · Scene 4 — Offline Reply & Mirror Failover
 * **Click:** **`Send Sample Reply`** → click **`Helper #1 Outage`** → click **`Wake Maya`**.
 > *"Finally, replying while Maya sleeps shows an honest 'Held by encrypted helper' tag rather than fake read ticks. If Helper #1 goes offline, Keet switches cleanly to Mirror #2 — and promotes your message to Direct P2P the moment Maya reconnects. You can also explore Settings or toggle networks yourself under Free Sandbox Controls. Thanks for watching!"*
